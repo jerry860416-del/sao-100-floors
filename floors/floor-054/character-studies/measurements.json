@@ -1,0 +1,100 @@
+{
+  "ai_assisted": true,
+  "human_reviewed": false,
+  "note": "Original pixel coordinates, zero-based and inclusive. See rain.md for sampling windows and limitations.",
+  "measurements": [
+    {
+      "id": "01",
+      "source_px": [
+        1536,
+        1024
+      ],
+      "y_inclusive": [
+        8,
+        994
+      ],
+      "height_px": 987,
+      "sha256": "92f2dff99af72ba08a26e8e8e9a6e3be0bc0b5a8b5a88582623f076b4c07a3a6",
+      "cape": {
+        "row": 254,
+        "x_inclusive": [
+          726,
+          961
+        ],
+        "width_px": 236,
+        "percent_of_height": 23.9
+      },
+      "skirt": {
+        "row": 481,
+        "x_inclusive": [
+          706,
+          973
+        ],
+        "width_px": 268,
+        "percent_of_height": 27.2
+      }
+    },
+    {
+      "id": "I",
+      "source_px": [
+        816,
+        848
+      ],
+      "y_inclusive": [
+        63,
+        798
+      ],
+      "height_px": 736,
+      "sha256": "073b706f7a84a235278144155eef89e59596aed0f4ad015bdeef8f1261749a20",
+      "cape": {
+        "row": 260,
+        "x_inclusive": [
+          280,
+          536
+        ],
+        "width_px": 257,
+        "percent_of_height": 34.9
+      },
+      "skirt": {
+        "row": 460,
+        "x_inclusive": [
+          265,
+          549
+        ],
+        "width_px": 285,
+        "percent_of_height": 38.7
+      }
+    },
+    {
+      "id": "II",
+      "source_px": [
+        816,
+        848
+      ],
+      "y_inclusive": [
+        60,
+        798
+      ],
+      "height_px": 739,
+      "sha256": "e086d930d733eb283f962af0ee45de9dbd6faa7d0f27c964da19bb79db98de7a",
+      "cape": {
+        "row": 264,
+        "x_inclusive": [
+          293,
+          522
+        ],
+        "width_px": 230,
+        "percent_of_height": 31.1
+      },
+      "skirt": {
+        "row": 435,
+        "x_inclusive": [
+          288,
+          527
+        ],
+        "width_px": 240,
+        "percent_of_height": 32.5
+      }
+    }
+  ]
+}
